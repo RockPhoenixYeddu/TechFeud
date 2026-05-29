@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TECH FEUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="board">
+
+        <h1 class="title">TECH FEUD</h1>
+
+        <h2 id="question">Loading question...</h2>
+
+        <div id="answers" class="answers-grid"></div>
+
+        <div id="strikeDisplay" class="strikes"></div>
+
+        <div class="controls">
+            <input 
+                type="text" 
+                id="guessInput" 
+                placeholder="Enter participant guess..." 
+                autocomplete="off"
+            >
+            <button onclick="submitGuess()">Submit</button>
+        </div>
+
+        <div class="navigation">
+            <button onclick="clearStrikes()">Clear Strikes</button>
+            <button onclick="revealAll()">Reveal All</button>
+            <button onclick="nextQuestion()">Next Question</button>
+        </div>
+
+    </div>
+
+    <script src="contents.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
